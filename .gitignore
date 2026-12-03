@@ -1,0 +1,6 @@
+/.venv/
+/build/
+/dist/
+/overview-*.png
+__pycache__/
+*.py[cod]
